@@ -1,0 +1,50 @@
+{
+  "pypdf": {
+    "published_wheel_sha256": {
+      "pypdf-7.2.0-py3-none-any.whl": "5edb9b033dd55cecead9303370e6854c1a3b979669bde1c46024cde0228405b1"
+    },
+    "source_archive": "pypdf-7.2.0.tar.gz",
+    "source_sha256": "b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110",
+    "source_url": "https://files.pythonhosted.org/packages/89/7b/5dff016bef001c3556c5fdd7645ec80251b78bb496b049d2ab9ec497b087/pypdf-7.2.0.tar.gz",
+    "sources": {
+      "Bug Reports": "https://github.com/py-pdf/pypdf/issues",
+      "Changelog": "https://pypdf.readthedocs.io/en/latest/meta/CHANGELOG.html",
+      "Documentation": "https://pypdf.readthedocs.io/en/latest/",
+      "Source": "https://github.com/py-pdf/pypdf"
+    },
+    "version": "7.2.0"
+  },
+  "tiktoken": {
+    "published_wheel_sha256": {
+      "tiktoken-0.12.0-cp312-cp312-manylinux_2_28_x86_64.whl": "edde1ec917dfd21c1f2f8046b86348b0f54a2c0547f68149d8600859598769ad",
+      "tiktoken-0.12.0-cp313-cp313-manylinux_2_28_x86_64.whl": "4a1a4fcd021f022bfc81904a911d3df0f6543b9e7627b51411da75ff2fe7a1be",
+      "tiktoken-0.12.0-cp314-cp314-manylinux_2_28_x86_64.whl": "d186a5c60c6a0213f04a7a802264083dea1bbde92a2d4c7069e1a56630aef830"
+    },
+    "source_archive": "tiktoken-0.12.0.tar.gz",
+    "source_sha256": "b18ba7ee2b093863978fcb14f74b3707cdc8d4d4d3836853ce7ec60772139931",
+    "source_url": "https://files.pythonhosted.org/packages/7d/ab/4d017d0f76ec3171d469d80fc03dfbb4e48a4bcaddaa831b31d526f05edc/tiktoken-0.12.0.tar.gz",
+    "sources": {
+      "changelog": "https://github.com/openai/tiktoken/blob/main/CHANGELOG.md",
+      "homepage": "https://github.com/openai/tiktoken",
+      "repository": "https://github.com/openai/tiktoken"
+    },
+    "version": "0.12.0"
+  },
+  "typing-extensions": {
+    "published_wheel_sha256": {
+      "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    "source_archive": "typing_extensions-4.16.0.tar.gz",
+    "source_sha256": "dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5",
+    "source_url": "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz",
+    "sources": {
+      "Bug Tracker": "https://github.com/python/typing_extensions/issues",
+      "Changes": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+      "Documentation": "https://typing-extensions.readthedocs.io/",
+      "Home": "https://github.com/python/typing_extensions",
+      "Q & A": "https://github.com/python/typing/discussions",
+      "Repository": "https://github.com/python/typing_extensions"
+    },
+    "version": "4.16.0"
+  }
+}

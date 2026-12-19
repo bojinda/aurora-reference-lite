@@ -1,0 +1,128 @@
+{
+  "research": {
+    "credential": "Save the OpenAI project key privately. Treat it like a password. OpenAI bills the associated project directly.",
+    "project": "The OpenAI project to use for embedding and research requests. It must match the separately approved funding project.",
+    "provider-ceilings": {
+      "Blank": "Let the selected provider use whatever is available under the shared dollar ceiling. A blank entry gives that provider no separate dollar ceiling or guaranteed share.",
+      "Zero": "Block new paid stages for that provider. Use zero when you need to keep the connection selected and prevent it from spending.",
+      "Positive amount": "Limit that provider’s part of the shared budget. Its settled spend and open or uncertain holds count toward the ceiling. Use it to limit how much one provider can use while leaving the shared allowance available to other authorized providers.",
+      "Example": "The shared monthly ceiling is $20 and $15 is already committed. Provider A has a $12 ceiling and $10 committed to it, so it can use up to $2 of the $5 shared balance. Provider B has a blank ceiling and can draw from the $5 while it remains available. A request that needs $3 from A and $1 from B is refused because A can cover only $2, even though the combined $4 would fit under the shared limit."
+    },
+    "research-reservation": "Aurora checks the maximum cost and tokens for the selected mode before dispatch. Fast has the smallest maximum. Usage shows settled and unresolved work.",
+    "global-dollar-ceiling": "Set the maximum API spending this installation can authorize during an accounting month. Every paid provider draws from this same limit. Available dollars reflect settled spending, amounts held for work in progress and uncertain charges. Enter zero to stop new paid work. This limit governs spending authorized by this installation. It does not change your AI provider’s billing limits or prevent other applications using the same provider account from incurring charges.",
+    "monthly-token-ceiling": "Set a separate monthly limit for metered input and output tokens across providers. Enter a whole number to control how much metered work can run even when dollars remain. Leave it blank to use the other applicable controls without a separate monthly token cap. Enter zero to stop work that needs metered tokens generation. Per-model and per-request limits still apply.",
+    "provider-connection": "Choose a provider to manage its connection and check whether it is verified. Your research configuration determines which provider runs each step.",
+    "research-instructions": "These shared instructions guide answers in all three Lite modes. Use them for terminology, tone and explanation style. Save and explicitly enable research to use a changed draft.",
+    "instruction-organization": "Supply the label used in the answer instructions. Collection selection and access have their own controls.",
+    "instruction-guidance": "Enter plain-text guidance for the final answer, up to 6,000 UTF-8 bytes. Variables such as {date}, HTML and shortcodes are passed as literal text. Keep credentials and personal case details out of these shared instructions. Give writing preferences that can be followed using the supplied evidence.",
+    "instruction-save": "Pause research and wait for active requests before saving a draft. Use the separate Enable research control in OpenAI connection settings when ready.",
+    "instruction-composed": "Preview the instructions in this draft. Save and explicitly enable research to use the new instructions.",
+    "instruction-history": "Review up to ten earlier drafts. The list helps recover earlier wording. To reuse it, enter the wording in the editor and save a new revision.",
+    "instruction-answer-behavior": {
+      "Research instructions": "Guide how the final-answer model explains the evidence it was given. Use them to explain terminology, prefer a concise finding or ask for an understandable calculation. If a governing provision never reached the evidence packet, review retrieval or rule behavior before changing answer guidance.",
+      "Built-in answer requirements": "The application supplies requirements for evidence-only answers, independent questions, source citations and a structured response. The model is instructed to explain supported findings and say what remains unresolved. The application separately checks response structure and citation identity, and enforces permissions and allowance. Check the original source to verify that a valid citation supports the interpretation.",
+      "Missing facts or sources": "When the evidence supports part of an answer, the assistant can give that cited finding and identify the missing fact or source. If the answer asks for a circumstance, include it with the full question in your next request. Previous messages stay outside the next model request."
+    },
+    "spending-allowances": {
+      "Dollar allowance": "Controls how much this installation can authorize for paid AI services during the accounting month.",
+      "Token allowance": "Controls metered model input and output during the accounting month, including embedding requests and generated answers.",
+      "Question allowance": "Counts questions from all research audiences on this installation. An Ask can make several AI calls and use one daily slot.",
+      "0": "All applicable limits must pass before a request can proceed. For example, the site can have five questions left and still be blocked because the monthly token allowance cannot cover the next request."
+    },
+    "save-spending-limits": "Pause research in Provider settings and let outstanding work settle before editing. Resolve any accounting fault first. Confirm and save the dollar and token ceilings to apply them to this ledger. The save keeps recorded usage and leaves research paused. Use the separate enable control after reviewing readiness.",
+    "recurring-spending-limits": "Appears when a reviewed migration allocation has expired. Use it to explicitly authorize the entered ceilings for the current and later accounting months. The earlier allocation covered its reviewed period. Saving provider funding or planning assumptions alone cannot renew it.",
+    "provider-funding": "Authorize this installation to spend from the exact OpenAI project within the saved limits. Verification and funding are separate.",
+    "provider-funding-project": "When selecting OpenAI, enter the project ID that this installation is authorized to use. It must match the project configured for the work. This field records spending authority. Manage and verify the connection separately in Provider settings.",
+    "save-provider-funding": "Pause research and resolve outstanding usage before changing funding. Limits and recorded usage remain in effect.",
+    "research-execution-allowance": "Questions share the installation’s daily query limit, monthly spending and optional token ceilings. Each question needs enough available allowance for its mode.",
+    "managed-enable": "Enable the approved modes after readiness checks pass. Later questions are independently admitted under their applicable reservations and the site limits.",
+    "recover-accounting": "Use the authorized recovery control if an interrupted operation is reported. It releases reservations for stages that never started and keeps stages with unconfirmed outcomes on hold for reconciliation. Review the resulting accounting state before enabling again. A missing response alone leaves the outcome uncertain.",
+    "recorded-live-usage": {
+      "0": "Review this installation’s lifetime settled usage, including retained imported settlements where applicable, and outstanding obligations. Cost & query limits shows the current month’s enforceable balances.",
+      "API spending and invoices": "The application records API costs using the saved rates for each stage and confirmed usage or reviewed reconciliation. Live amounts can show fractions of a cent, with up to six decimal places in USD. Consult the provider’s invoice for billed amounts. Account credits, taxes and activity outside this ledger can make the invoice differ.",
+      "Settled API spending": "Amount recorded after the application confirms or reconciles a stage’s usage. A request can have settled stages even if it produced no completed answer.",
+      "Settled tokens": "Recorded input and output tokens across metered stages. Input includes the text sent to a model, such as the question, instructions and evidence. Output includes the model’s generated response and any reasoning counted in output by that provider. When a trace shows reasoning separately, it is a breakdown of the output count.",
+      "Reserved cost": "Maximum dollars currently held for work waiting to run or already sent. This amount reduces availability while the work is open. At settlement, the application replaces the hold with the recorded usage and releases any unused amount.",
+      "Unresolved cost": "Amount held when the application cannot confirm what ran or what usage was recorded. The hold stays in the ledger, including across the end of a month. An authorized operator must reconcile the outcome using the available evidence. The application does not automatically refund or repeat a potentially charged call.",
+      "Outstanding requests / Accounting": "See how many operations are open or unresolved and whether the ledger is paused or stopped for reconciliation. Use Provider settings to check if the selected research configuration can actually run."
+    },
+    "spending-balances": {
+      "Available allocation and tokens": "These balances reflect settled usage and outstanding holds for the current accounting month. A positive balance can still be too small for the next question’s maximum reservation.",
+      "Active or uncertain work": "Outstanding holds can reduce the available allowance across month boundaries. An accounting fault stops provider work until reviewed."
+    },
+    "research-usage-stages": "A question may use an embedding request, evidence protection or refinement, and an answer. Aurora records usage for the stages that run. The documentation and Usage screen explain uncertain charges and outstanding reservations."
+  },
+  "wordpress": {
+    "backend-setup": {
+      "Matched software update": "Use this to update an existing assistant. Install the approved ZIP, which supplies the WordPress plugin and its matched backend files and bundled dependencies. Complete backend setup for that release. The update changes the software used by the same installation. Its private workspace, documents, indexes, credentials, settings, account selections, reports and current ledger stay with the site.",
+      "Private assistant ZIP": "Use this to back up the assistant’s transferable data or restore it to a compatible assistant. It carries document and accounting history as well as settings. WordPress accounts and provider credentials are managed separately on the destination.",
+      "0": "A private assistant backup is not a complete WordPress website backup. Website content, accounts, membership data, media and credentials require separate arrangements.",
+      "Before maintenance": "Pause research and let outstanding requests and document work finish. Calls already sent can still settle. Resolve faults or uncertain obligations before switching releases or authorizing destination spending. Changing the research access stage is a separate action."
+    },
+    "site-migration": "Download and keep a private ZIP from Lite. A new valid transfer replaces the temporary result. Choose Restore a Lite backup to validate a compatible ZIP before confirming replacement.",
+    "document-index-cost": "OpenAI charges your project for the published excerpts needed to update the index. Publish within the library capacity, then review and approve the build.",
+    "document-upload-file": "Use a PDF with selectable text, or upload a TXT or Markdown file. If a scanned PDF has no selectable text, obtain a searchable copy and compare it with the original.",
+    "document-processing": {
+      "Start with one passage": "Choose this for a short notice, letter, or file without numbered sections. You can split long passages during review.",
+      "Suggest boundaries from article and paragraph numbers": "Choose this for a PDF with consistently numbered articles and paragraphs. Check the suggested sections against the original."
+    },
+    "document-worker-schedule": "If a document or approved index stays queued, choose Start queued work and refresh its status.",
+    "document-authority": {
+      "Rules, policies or requirements": "Choose this when the document sets rules that people must follow.",
+      "Guidance or explanations": "Choose this for material that explains how to apply rules or offers advice. Guidance cannot replace a binding passage."
+    },
+    "document-passages": "Aurora divides documents into searchable passages automatically. A passage can contain a section, paragraph, table or another part of the source. Browse by passage number or find it by number or wording.",
+    "document-flagged": "Little or no substantive text was extracted. Compare the original page with the extracted text. Add missing source wording if needed. A genuinely blank page needs no correction.",
+    "document-number": "Use the number printed in the source. Repeated numbers can be intentional. Leave the number empty for unnumbered wording.",
+    "document-wording": "Correct the searchable wording to match the original. The original file stays intact.",
+    "document-add": "Transcribe missing source wording. Check the source location before saving.",
+    "document-remove": "Remove this passage from searchable text. The downloaded original stays intact.",
+    "document-split": "Choose the last line of the first passage, or use Split long line for an oversized source line. Review the boundary before confirming.",
+    "document-merge": "Compare adjacent passages and join them when they belong together.",
+    "document-final-review": "Confirm the saved extraction before publishing. Check flagged pages and include any important missing source wording.",
+    "document-published": "Edit the searchable extraction of this edition and apply it when ready. Update the library index after a change. Indexing requires approval and research is enabled separately.",
+    "document-replacements": "Compare wording from two documents with governing terms. The replacement document needs a saved Valid from date later than the earlier document’s start, if it has one. Select both passages, then confirm the effective date. Clear either selection or cancel before confirming. Published relationships are retained.",
+    "backend-readiness": {
+      "Ready": "The backend setup or readiness check has confirmed the selected runtime, its required dependencies, private storage and accounting database. Check Provider and research status separately for connections, indexes, funding and execution. A ready backend can still have research paused or blocked.",
+      "Matched": "The installed plugin and the selected private backend have the same application release. Replacing the plugin ZIP changes the WordPress code. When the private backend still points to a recognized predecessor, choose Complete backend setup to finish the update.",
+      "Pending / Setup error": "Check the reported reason. If document or accounting work is still active, let it finish and retry the same setup. An unresolved provider obligation or accounting fault needs review first. If an established ledger or private file is missing, retain the workspace and recover the current data before continuing."
+    },
+    "backend-operation": {
+      "Set up private backend": "Use on a fresh supported installation. This creates the private runtime and initializes the workspace and ledger. The packaged workflow requires single-site WordPress on HTTPS with the supported private storage layout. Set a named accounting time zone in WordPress if requested.",
+      "Complete backend setup": "Run after replacing the plugin with an approved matched ZIP. Setup pauses research through the retained runtime. It can select the new backend once accounting and document work are idle. If setup reports active work, let it finish and retry. It checks the current workspace and ledger in place. An ordinary software update keeps compatible indexes, published documents, local settings and accounting. Research remains paused after the switch.",
+      "Check readiness": "Recheck the installed backend, release files, dependencies, private storage and ledger. Use this after setup or recovery. This check makes no provider request. Verify the expected settings and data before resuming authorized execution."
+    },
+    "backend-python": "Check what web PHP can actually run, including the interpreter, virtual environment and compatibility with the bundled offline dependencies. Use the results to diagnose setup errors. The packaged backend requires a final CPython 3.12, 3.13 or 3.14 on Linux x86-64 with glibc 2.28 or later. Backend details shows the installed component versions.",
+    "backend-recovery": {
+      "Recover previous release / Prepare recovery": "Use only when an eligible retained backend is offered and you have its matching plugin ZIP. Pause and drain the installation first. Preparing recovery selects that backend after it verifies the current data. Document access pauses until you install the matching plugin ZIP. A pending import must finish first, and an installation with retained imported accounting history requires a compatible forward release.",
+      "Keep the current ledger": "Keep the receipts, outstanding obligations and settlements recorded since any earlier backup, including zero-dollar historical settlements. These still record processing and token use. Restoring an old ledger can lose usage or make committed allowance appear available. If the predecessor cannot read the current ledger, preserve the ledger and use a compatible forward release."
+    },
+    "assistant-backup-export": {
+      "Documents and research data": "The ZIP carries the private document workspace, including originals, retained drafts, reviewed and published revisions, and compatible canonical-excerpt indexes. Install the compatible application package separately.",
+      "Settings and history": "The archive carries the supported settings profile, available model catalogue drafts and assignments, the saved non-secret OpenAI project reference where present, reports, resolution history, retention information and accounting history. This includes retained earlier ledgers where present. Historical receipts, quota records and funding decisions document past activity. They do not grant permission to spend on the destination. Older supported archives can only supply the fields they contain.",
+      "Keep the ZIP private": "The archive can contain complete private documents, report questions and answers, model requests, source passages and account-linked usage. Use private storage and transfer it only to authorized recipients. Validation checks the contents for damage, consistency and compatibility. Select a trusted archive from the intended source.",
+      "Export assistant / Download assistant ZIP": "Prepare a snapshot of the document workspace, WordPress assistant data and ledger. Wait for any active operation to finish before retrying a busy export. The page downloads the ZIP when ready and can offer the download link again when you return. Download before the temporary transfer expires.",
+      "Before export": "Pause research and let outstanding requests and document work finish. Calls already sent can still settle."
+    },
+    "assistant-backup-upload": "Choose a trusted backup from a compatible Lite installation. Pause research and finish outstanding work before confirming replacement.",
+    "assistant-backup-progress": {
+      "Replace assistant data and restore": "Replace this assistant’s documents, indexes and settings with the reviewed backup. Newer application data, including locally recorded usage history, will be lost. Actual provider charges are unaffected. Changes to destination permissions, settings or ledger state can require a new review. After import, review local research administrator permissions, destination credentials and spending authorization before enabling research.",
+      "Refresh status / Retry restore / Resume restore": "Check progress before starting another operation. For an interrupted upload, reselect the same ZIP contents. If installing or applying the reviewed transfer was interrupted, return to Backup & migration and resume the existing import. The backend stays unavailable across an incomplete workspace handoff.",
+      "Cancel transfer / Start over": "Cancel the temporary transfer before you confirm replacement. Retry cleanup if cancellation is interrupted. Once replacement starts, retry the same restore with the existing upload. Cancel is unavailable for that stage."
+    },
+    "migration-accounting": {
+      "0": "Import keeps the source ledger as history and the destination’s operational ledger separate. Use this review to authorize how much the destination can spend in the current accounting period after source use and other commitments. Ordinary monthly controls enforce the resulting limits on new work.",
+      "Accounting holds": "If imported obligations remain open or the history has an accounting fault, the allocation form is blocked. Use the existing authorized accounting recovery procedure for provider obligations.",
+      "Imported historical usage / later months": "Review carried history on Usage and the decision on Backup & migration. The initial allocation covers the reviewed period. When it expires, explicitly authorize recurring ceilings in Cost & query limits before starting new paid work. Provider verification, funding authorization and enabling Standard research remain separate."
+    },
+    "migration-allocation-kind": {
+      "OpenAI project · shared with the source": "Use when both installations draw on the same source project allocation. Enter the matching OpenAI project ID. The application deducts applicable recorded source usage and any carried amounts once, then deducts the additional amounts you enter. The accounting time zones must match for this review.",
+      "OpenAI project · separate funds": "Use when the destination has a genuinely separate allocation. Enter its OpenAI project ID. Imported receipts stay in history, and the preview deducts the additional commitments you enter from the destination’s separately approved amount."
+    },
+    "migration-allocation-project": "Enter the project ID for an OpenAI allocation. For a shared allocation, use the matching source project.",
+    "migration-allocation-amount": "Enter the approved total for that funding scope and period before the deductions shown on this form. Enter zero USD if no paid spending is authorized. Leave the token limit blank for no independent ceiling, or enter the approved total for metered tokens. Zero tokens leaves no metered allowance.",
+    "migration-elsewhere": "Include commitments the archive cannot account for, such as spending from another application or amounts another site still has authority to use. Enter zero when there are none. For shared funding, the displayed source usage is already accounted for in the calculation.",
+    "migration-quota-scope": "If the archive includes questions from the current period, choose Allocated separately or already reduced for prior use only after checking the destination limits. A selection of Still shared with another site blocks confirmation. The import preserves the source usage record and does not copy individual account allowances or combine live counters across sites.",
+    "migration-confirm-allocation": "Check the resulting monthly dollars and tokens before confirming. For example, an approved shared $30 with $9 recorded on the source and $6 committed elsewhere leaves $15 for this installation. Confirmation records that reviewed allocation and keeps research paused. The preview relies on your entries for activity outside the archive."
+  }
+}

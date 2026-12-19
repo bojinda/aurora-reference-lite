@@ -1,0 +1,21 @@
+{
+  "base_distribution": "tiktoken==0.12.0+aurora.1",
+  "distribution": "tiktoken==0.12.0+aurora.1.lite",
+  "changes": "Requests is an optional remote-loading extra. Wheel payload and notice bytes are preserved.",
+  "repack_tool": "dependencies/tiktoken/repack-lite.py",
+  "wheels_sha256": {
+    "tiktoken-0.12.0+aurora.1.lite-cp312-cp312-manylinux_2_28_x86_64.whl": "3c48d3694faab19396ffde3445c69a9dbe7bb6e2038c7e25136ada105d497737",
+    "tiktoken-0.12.0+aurora.1.lite-cp313-cp313-manylinux_2_28_x86_64.whl": "505757d55a4463d3c741092c483fcf19cd92431fd20fd08ebbad57b1f733d66d",
+    "tiktoken-0.12.0+aurora.1.lite-cp314-cp314-manylinux_2_28_x86_64.whl": "36fea99ff857dd6b02f9d7f9561efad366900563c67874806a7e5a9421eb75e3"
+  },
+  "qualification_fixture_sha256": {
+    "compare-runtime.py": "56440ee048898ac7ffbf43f097f2accc3d762ee1ac590283270374d7fc6f2582",
+    "compare-wordpress-requests.py": "645db6b9b2f7cb8328373836ce2313581b86d6198dd54df6c3c4d7dba6eb82f4",
+    "deep-baseline.json": "90cfd364827ae954236d6b61c9abb94154517acaafa7a5811aaf04396addcb4c",
+    "fictional-publication.zip": "bf09337e5513e96425b602a87a945440ad9accf6d29c9c54e3f644d44fb4d720",
+    "fixture-request-bodies.json": "0f350da340793e6fbad8ea1ce1973d2a1dfef38d5afe13e27f83ee8fe8c0e965",
+    "token-parity.py": "06aeea4404ca8bd31e09ad3a7fbf0f1e34dcfffbeccfc5447862e0d5e32a1aad",
+    "upstream-baseline.json": "d3217611e3fc818465a2ce3c9b256c08b66abeb97a2be224056c7e33997740dd",
+    "wordpress-baseline.json": "3eb8587875e52302e6e68301ad652e56ab27af2999aeb2e0b808004a9337f3ab"
+  }
+}

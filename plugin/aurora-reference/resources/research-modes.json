@@ -1,0 +1,35 @@
+{
+  "indexed": {"model": "text-embedding-3-small", "evidence_budget": 24},
+  "common": {
+    "representation": "B",
+    "allocation": "relevance-first",
+    "document_representation": "excerpt",
+    "lexical_representation": "existing",
+    "lexical_scoring": "existing",
+    "fusion_weight": "balanced",
+    "article_promotion": "on",
+    "evidence_budget": "24",
+    "bundle_strategy": "greedy",
+    "qualification_timing": "immediate",
+    "protected_family_priority": "off",
+    "semantic_protection_candidate_limit": "32",
+    "reranking": "off",
+    "semantic_protection_model": "gpt-6-luna",
+    "semantic_protection_effort": "medium",
+    "semantic_protection_output_tokens": 4096,
+    "semantic_protection_representation": "original",
+    "semantic_protection_preference": "balanced",
+    "semantic_protection_prompt_recipe": "current",
+    "semantic_refinement_model": "gpt-6-luna",
+    "semantic_refinement_effort": "medium",
+    "semantic_refinement_output_tokens": 4096,
+    "semantic_refinement_representation": "original",
+    "semantic_refinement_preference": "balanced",
+    "semantic_refinement_prompt_recipe": "current"
+  },
+  "arms": {
+    "A": {"semantic_protection": "off", "semantic_refinement": "off"},
+    "B": {"semantic_protection": "on", "semantic_refinement": "off"},
+    "C": {"semantic_protection": "on", "semantic_refinement": "on"}
+  }
+}

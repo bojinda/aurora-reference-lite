@@ -1,0 +1,5 @@
+{
+  "backend/dependencies/cpython-312-x86_64-linux-gnu/tiktoken/_tiktoken.cpython-312-x86_64-linux-gnu.so": "9592e5c1e4a26f2e092af6cb8bda64697d0a1cd103c37b369354dd16321747cc",
+  "backend/dependencies/cpython-313-x86_64-linux-gnu/tiktoken/_tiktoken.cpython-313-x86_64-linux-gnu.so": "85c53a5e6d4f9eef1e9e0258e37bc9f34fbca28ba030d532b4d1a876bdc46acf",
+  "backend/dependencies/cpython-314-x86_64-linux-gnu/tiktoken/_tiktoken.cpython-314-x86_64-linux-gnu.so": "cf91bec966939bc49d4f0d6355b09fe647bdd304b4b03926b2541ac56fec7873"
+}

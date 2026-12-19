@@ -1,0 +1,33 @@
+Aurora Reference Lite
+Author of this distribution: Aurora Home Systems
+Copyright (C) Jordan, original application and Contract Chunker code
+
+Jordan grants the right to redistribute and modify the Aurora-owned application
+source under the GNU General Public License as published by the Free Software
+Foundation, version 3 or, at your option, any later version (GPL-3.0-or-later).
+This includes the Aurora-owned build tools and regression tests in the source
+tree. The program comes without warranty, including any implied warranty of
+merchantability or fitness for a particular purpose. See LICENSE for the terms.
+
+Jordan Lafond owns the original code shared by Aurora Reference Lite and
+Aurora Reference Professional. TCRC Contract Assistant is the historical
+predecessor under the same copyright owner. Aurora Home Systems publishes
+this Lite distribution. Historical releases retain their original terms.
+
+Additional license grant for Contract Chunker
+
+Jordan additionally licenses the owner-controlled code of contract_chunker.py
+included in Aurora Reference under GNU GPL version 3 or, at your option, any
+later version (GPL-3.0-or-later). Aurora uses this grant. The included script
+is unchanged from d339c019ae72dc143088722c270615d3bf34e7e7, SHA-256
+bf00222b815624d79f618426399fe2ff8beddc56b8cdb95cf774c0953d6b1ef8.
+The original Contract Chunker release retains its AGPLv3 terms. Its original
+license text is preserved in contract-chunker-LICENSE.txt alongside the script.
+
+Third-party materials
+
+The grants above cover only owner-controlled code. Third-party code, data and
+notices remain under their respective terms. The pinned Python distributions
+include their license texts and applicable notices in their distribution
+metadata. The MIT notice in tiktoken-LICENSE.txt applies to tiktoken and the
+cl100k_base.tiktoken encoding file. See openai/tiktoken issue 92, April 5, 2023.

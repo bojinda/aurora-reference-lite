@@ -1,0 +1,1 @@
+dependencies/tiktoken/source.patch -text whitespace=-blank-at-eol

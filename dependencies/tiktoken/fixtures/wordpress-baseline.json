@@ -1,0 +1,68 @@
+[
+  {
+    "body_sha256": "7ad264c4de52862b27a71ef14bd42987068cd2a97b6d28224b43bf3c2b3b5655",
+    "native_embedding_item_tokens": [
+      11,
+      6,
+      13
+    ],
+    "path": "/v1/embeddings",
+    "text_token_sha256": "34da79d7f7b72adc39896944365bf7b169640996d0aa491ec8e10bb854dd3c2b",
+    "text_tokens": 99
+  },
+  {
+    "body_sha256": "770feac05640cec77128a7de73b0ef6e716132b899c29a093e3ab3110c0b0e06",
+    "native_embedding_item_tokens": [
+      12
+    ],
+    "path": "/v1/embeddings",
+    "text_token_sha256": "a16090263e4a148d34f75a7e3098ce1b0f4f653bfe5c201057eb268c426db365",
+    "text_tokens": 58
+  },
+  {
+    "body_sha256": "fdeacaeed8ed027f19f414f6fa3aeaabb0f44ec465c6bac347bc6166d2b11613",
+    "path": "/v1/responses/input_tokens",
+    "text_token_sha256": "8010ee07f7157b658e3fa9930c0aa3f7f51a26f3485c934af9fe033e62d3f36f",
+    "text_tokens": 1950
+  },
+  {
+    "body_sha256": "81df683ce34227bdfd07ead267bc8989e423b589d155d6f3fb6c44d195a58c37",
+    "path": "/v1/responses",
+    "text_token_sha256": "b9d1d804b1ec6d89e57095b8f50d69aab8e8c8d649ca1f2af584098340e90e78",
+    "text_tokens": 1983
+  },
+  {
+    "body_sha256": "770feac05640cec77128a7de73b0ef6e716132b899c29a093e3ab3110c0b0e06",
+    "native_embedding_item_tokens": [
+      12
+    ],
+    "path": "/v1/embeddings",
+    "text_token_sha256": "a16090263e4a148d34f75a7e3098ce1b0f4f653bfe5c201057eb268c426db365",
+    "text_tokens": 58
+  },
+  {
+    "body_sha256": "9654a735b97f8c89ce5787a940eb4798ed0b601a711507d1be72021508ae7f09",
+    "path": "/v1/responses/input_tokens",
+    "text_token_sha256": "0a68b8ff024f99a2f63cff52e9feacb056cd41928ec2169f2b21608cad0458b2",
+    "text_tokens": 1950
+  },
+  {
+    "body_sha256": "7773aa18bb89a9c9294d4ca8a4a7c41fb3ee064894e0a56da19c462c580c654f",
+    "path": "/v1/responses",
+    "text_token_sha256": "3c2ecc79c10dd41debc154f125fce320af8c285ffab51f2d8a75027efb44f810",
+    "text_tokens": 1983
+  },
+  {
+    "body_sha256": "f0b68b4c431e0f06c1714ffec9e2f4da9a52e5f4baf2d425839170dde94ca0ad",
+    "native_embedding_item_tokens": [
+      11,
+      6,
+      13,
+      12,
+      13
+    ],
+    "path": "/v1/embeddings",
+    "text_token_sha256": "2235bfaa6485c4a3eca0442ced5ce054fb5333e797f58399211f3709cf530d1f",
+    "text_tokens": 162
+  }
+]

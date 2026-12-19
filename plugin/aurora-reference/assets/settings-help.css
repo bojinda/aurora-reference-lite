@@ -1,0 +1,21 @@
+.tcrc-setting-help-panel {
+    background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; box-shadow: 0 5px 16px #1d232728;
+}
+.tcrc-setting-help { display: inline-block; white-space: nowrap; font: normal 13px/1.5 sans-serif; vertical-align: middle; }
+.tcrc-setting-help-trigger {
+    display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0;
+    border-radius: 4px; background: transparent; color: #2271b1; cursor: pointer;
+}
+.tcrc-setting-help-trigger > span {
+    box-sizing: border-box; width: 16px; height: 16px; border: 1px solid currentColor; border-radius: 50%;
+    font: bold 12px/14px sans-serif; text-align: center;
+}
+.tcrc-setting-help-trigger:hover, .tcrc-setting-help-trigger[aria-expanded="true"] { background: #eef4f9; }
+.tcrc-setting-help :focus-visible { outline: 2px solid #2271b1; outline-offset: 1px; }
+.tcrc-setting-help-panel {
+    position: fixed; z-index: 100; box-sizing: border-box; width: 22rem; padding: 12px;
+    color: #1d2327; text-align: start; white-space: normal; overflow: auto; overscroll-behavior: contain;
+}
+.tcrc-setting-help-panel:not([hidden]), .tcrc-setting-help-panel .tcrc-setting-help-text { display: block; }
+.tcrc-setting-help-panel .tcrc-setting-help-text + .tcrc-setting-help-text { margin-top: 8px; }
+.tcrc-setting-help-panel .tcrc-setting-help-text strong { display: inline; color: inherit; font: inherit; font-weight: 600; }

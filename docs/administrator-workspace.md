@@ -1,0 +1,7 @@
+# Aurora Reference Lite administrator workspace
+
+The five areas are Research, Documents, Usage, Settings and Maintenance. The existing owners still handle authorization, publication, research and accounting. OpenAI connection, research modes and research instructions are under Settings. Backend recovery and private backup export are under Maintenance. Lite has no historical-report browser. Supported historical records remain available to the backup and retention processes.
+
+A fresh installation starts with one document library. A compatible predecessor keeps its existing internal library identity, so source references, effective dates, editions and index files survive the update. An installation with more than one live source namespace or with a second namespace represented in drafts or publications requires review in the matched predecessor. The update refuses those configurations before switching the backend. Backups go through the same check. The installer neither rewrites archived catalogue identities nor relaxes publication grants.
+
+The document library shows paginated drafts and published editions. A damaged draft row remains visible as unavailable and does not hide other rows. Published originals are checked against the reviewed catalogue and streamed only to a currently authorized administrator. Research can search the whole library or one selected document family. The existing effective-date, edition, evidence and citation checks still apply.

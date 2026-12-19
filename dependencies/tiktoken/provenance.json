@@ -1,0 +1,194 @@
+{
+  "build_image": {
+    "config": "sha256:996e7b8c740c8773b52120ea8add8b6351f7e54fd5290b4424a23c2707728386",
+    "layers": [
+      {
+        "sha256": "451a768cf333c4e3da3ffa6e95da36657d2366b9bdba86c5e2281093a0b60f2f",
+        "size": 72736325,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:451a768cf333c4e3da3ffa6e95da36657d2366b9bdba86c5e2281093a0b60f2f"
+      },
+      {
+        "sha256": "3fe9f61ee83a26a6de510f1838f88d95f689ad0b1ef923348c2e260040263bb9",
+        "size": 718,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:3fe9f61ee83a26a6de510f1838f88d95f689ad0b1ef923348c2e260040263bb9"
+      },
+      {
+        "sha256": "a24e60dc7d29c8618aab3956ca5f338b27c9919181a5d811f5630235d9691ffa",
+        "size": 126696,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:a24e60dc7d29c8618aab3956ca5f338b27c9919181a5d811f5630235d9691ffa"
+      },
+      {
+        "sha256": "f2ddb540f9b7288db4ae724d174cb7dead93afdb3a289fd5588e8e60d61edf25",
+        "size": 164,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:f2ddb540f9b7288db4ae724d174cb7dead93afdb3a289fd5588e8e60d61edf25"
+      },
+      {
+        "sha256": "f8a1e36e70bcfbd639cca5c50fb9d6e097ae3e90aed5fa5669d91a8a22557f25",
+        "size": 4449,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:f8a1e36e70bcfbd639cca5c50fb9d6e097ae3e90aed5fa5669d91a8a22557f25"
+      },
+      {
+        "sha256": "81f0998fff2849cbce28287f476db01fa11f7511b71812e2598d319c4b89e726",
+        "size": 30401,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:81f0998fff2849cbce28287f476db01fa11f7511b71812e2598d319c4b89e726"
+      },
+      {
+        "sha256": "34c4dd09e0ddedd123904bfe5ca5caf0a4460d20b4bc9bb0ea0ba1c76feaa492",
+        "size": 368,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:34c4dd09e0ddedd123904bfe5ca5caf0a4460d20b4bc9bb0ea0ba1c76feaa492"
+      },
+      {
+        "sha256": "239112addd00f3904e3c2edb167fd417eb657383f0346b9a800964f3219f3a3f",
+        "size": 3113,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:239112addd00f3904e3c2edb167fd417eb657383f0346b9a800964f3219f3a3f"
+      },
+      {
+        "sha256": "bb0ff8101aca3356b37f3f6e69f64fcccae1d02e41b552cf7e745d7c778445b9",
+        "size": 241148822,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:bb0ff8101aca3356b37f3f6e69f64fcccae1d02e41b552cf7e745d7c778445b9"
+      },
+      {
+        "sha256": "a54415052486dfce4474fbbffa53afade6f0a723414f0e9b5fa78799d987792e",
+        "size": 978,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:a54415052486dfce4474fbbffa53afade6f0a723414f0e9b5fa78799d987792e"
+      },
+      {
+        "sha256": "9eaa4845b6241faf72e4ad9ebbda50150393180868d6831057ae9a2b9788fb05",
+        "size": 1009144,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:9eaa4845b6241faf72e4ad9ebbda50150393180868d6831057ae9a2b9788fb05"
+      },
+      {
+        "sha256": "891afe06333b7c3249aa23f700c7422faf63598c5db6cc1c2cc0b7328ae7cddc",
+        "size": 1101,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:891afe06333b7c3249aa23f700c7422faf63598c5db6cc1c2cc0b7328ae7cddc"
+      },
+      {
+        "sha256": "481a39211ba64b060933e5d259583bbd3708b17a353680641ed17de867a25715",
+        "size": 728718,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:481a39211ba64b060933e5d259583bbd3708b17a353680641ed17de867a25715"
+      },
+      {
+        "sha256": "c24fb50dbea20a428541d21be4ba1b1b447f24b5ba1e03a00ca492c382ad3206",
+        "size": 647,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:c24fb50dbea20a428541d21be4ba1b1b447f24b5ba1e03a00ca492c382ad3206"
+      },
+      {
+        "sha256": "a1bed36e62016c56a546aafabdd1e5f558a8eadb791b3902d890017cef2ab4ce",
+        "size": 705066,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:a1bed36e62016c56a546aafabdd1e5f558a8eadb791b3902d890017cef2ab4ce"
+      },
+      {
+        "sha256": "7886f60496751d592d9085c2831294a60f69ed4744c899c2aceb717622972310",
+        "size": 1117,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:7886f60496751d592d9085c2831294a60f69ed4744c899c2aceb717622972310"
+      },
+      {
+        "sha256": "4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+        "size": 32,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1"
+      },
+      {
+        "sha256": "4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+        "size": 32,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1"
+      },
+      {
+        "sha256": "2a6af9c955cca8a76c5a67e799f3f518050687ce1d6f3252eec44a2604cf81ab",
+        "size": 90114,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:2a6af9c955cca8a76c5a67e799f3f518050687ce1d6f3252eec44a2604cf81ab"
+      },
+      {
+        "sha256": "f194bbad2899e9653fcf48690149fdd51e7d6c3cdcdba566d5e2d03cfa9ecb24",
+        "size": 314697,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:f194bbad2899e9653fcf48690149fdd51e7d6c3cdcdba566d5e2d03cfa9ecb24"
+      },
+      {
+        "sha256": "f0ddbcbb8817324092b74bd786e94fb7b93f394ec3af12ae3792932861a49ead",
+        "size": 2443414,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:f0ddbcbb8817324092b74bd786e94fb7b93f394ec3af12ae3792932861a49ead"
+      },
+      {
+        "sha256": "9c089cc82683c5fb9aa9c5386e7e9af3c96bb1a6d0b15367835aa43c0f45941f",
+        "size": 13798176,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:9c089cc82683c5fb9aa9c5386e7e9af3c96bb1a6d0b15367835aa43c0f45941f"
+      },
+      {
+        "sha256": "30b266c6be912f16b5d242608beaaf9032856a324a198ffd4c0ee3bf26751df4",
+        "size": 107536,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:30b266c6be912f16b5d242608beaaf9032856a324a198ffd4c0ee3bf26751df4"
+      },
+      {
+        "sha256": "01bd228ca9212c6498c4c99d73101634bdf3a8aeeb3b185074a3a990e12fec64",
+        "size": 304491309,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:01bd228ca9212c6498c4c99d73101634bdf3a8aeeb3b185074a3a990e12fec64"
+      },
+      {
+        "sha256": "0c197826fdd9b0d838e94d5b279891a7c74d708f6ac2123c2700d413d0487a52",
+        "size": 9741,
+        "url": "https://quay.io/v2/pypa/manylinux_2_28_x86_64/blobs/sha256:0c197826fdd9b0d838e94d5b279891a7c74d708f6ac2123c2700d413d0487a52"
+      }
+    ],
+    "reference": "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e"
+  },
+  "cargo_archive_inventory": "crate-notices.json",
+  "experimental_distribution": "tiktoken==0.12.0+aurora.1",
+  "input_hashes": {
+    "downstream-tiktoken.patch": "d07c8c5b7652340015154df2b7c57c3b68b8ebf11d86fec559a223c976dfd72c",
+    "inputs/cargo-1.90.0-x86_64-unknown-linux-gnu.tar.xz": "9853db03d68578a30972e2755c89c66aec035fec641cf8f3a7117c81eec2578d",
+    "inputs/python-build/pins.json": "5fdfc584b6933c953dc5cb7fde7e1dadbc2a8436f738bbc29f1ba99e44e3ab60",
+    "inputs/quay-index.json": "a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+    "inputs/rust-1.90.0.toml": "489c19f20d331765ab2835661eb546de90f6446a107a8db83045e7371e45cae2",
+    "inputs/rust-std-1.90.0-x86_64-unknown-linux-gnu.tar.xz": "663f4ab7945b392d5e5294dec1b050a66820a20e86f084ec37eeb0f2f7ff5569",
+    "inputs/rustc-1.90.0-x86_64-unknown-linux-gnu.tar.xz": "48c2a42de9e92fcae8c24568f5fe40d5734696a6f80e83cc6d46eef1a78f13c9",
+    "inputs/tiktoken-0.12.0.tar.gz": "b18ba7ee2b093863978fcb14f74b3707cdc8d4d4d3836853ce7ec60772139931",
+    "source/tiktoken-0.12.0+aurora.1-source.tar.gz": "8d51ed5c20ed1d9b6fc11c74015e3f595d519461d68f07f84f171a2fc432eed7",
+    "source/tiktoken-0.12.0/Cargo.lock": "9b5fb0d3f166026d3861bdd6db2b58d74006a3e95ca3ce33a3d2ec2af0735523"
+  },
+  "packed_wheel_notice_inventory": "wheel-notice-inventory.json",
+  "python_build_distributions": {
+    "semantic-version": {
+      "filename": "semantic_version-2.10.0-py2.py3-none-any.whl",
+      "sha256": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+      "url": "https://files.pythonhosted.org/packages/6a/23/8146aad7d88f4fcb3a6218f41a60f6c2d4e3a72de72da1825dc7c8f7877c/semantic_version-2.10.0-py2.py3-none-any.whl",
+      "version": "2.10.0"
+    },
+    "setuptools": {
+      "filename": "setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+      "version": "80.9.0"
+    },
+    "setuptools-rust": {
+      "filename": "setuptools_rust-1.12.0-py3-none-any.whl",
+      "sha256": "7e7db90547f224a835b45f5ad90c983340828a345554a9a660bdb2de8605dcdd",
+      "url": "https://files.pythonhosted.org/packages/f9/7b/d05b1778f2d4e354d103e3421c6267d923032fefcc5ca5b7df0cb21cefd0/setuptools_rust-1.12.0-py3-none-any.whl",
+      "version": "1.12.0"
+    },
+    "wheel": {
+      "filename": "wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+      "version": "0.45.1"
+    }
+  },
+  "repo_inputs": {
+    "Cargo.lock": "9b5fb0d3f166026d3861bdd6db2b58d74006a3e95ca3ce33a3d2ec2af0735523",
+    "crate-notices.json": "c7bfccdfb04ef1a90c0a82da27643d42e71f4c7af9bed0d058b5d76c063fb274",
+    "inputs/cargo-vendor.tar.gz": "86c10d398d57cd9dd0c66a70d831f7eb669076f6f7643db9aae35504722697e2",
+    "inputs/tiktoken-0.12.0+aurora.1-source.tar.gz": "8d51ed5c20ed1d9b6fc11c74015e3f595d519461d68f07f84f171a2fc432eed7",
+    "inputs/tiktoken-0.12.0.tar.gz": "b18ba7ee2b093863978fcb14f74b3707cdc8d4d4d3836853ce7ec60772139931",
+    "source.patch": "d07c8c5b7652340015154df2b7c57c3b68b8ebf11d86fec559a223c976dfd72c",
+    "wheel-notice-inventory.json": "73341c35af7164dc74b4d9f8e04cc9b1ae51cd5d0077969b879f15103ef0f0a2"
+  },
+  "reproducible_wheels_sha256": {
+    "tiktoken-0.12.0+aurora.1-cp312-cp312-manylinux_2_28_x86_64.whl": "c904acd74de0c959fb167ecf9a308b5571465aa00f6f587658990b1268ba75d6",
+    "tiktoken-0.12.0+aurora.1-cp313-cp313-manylinux_2_28_x86_64.whl": "aa8ebef81a5025cd4a6e06c07933562897019b9ddcf1167f38a989cbf31a556f",
+    "tiktoken-0.12.0+aurora.1-cp314-cp314-manylinux_2_28_x86_64.whl": "dcccad749f126f1cd2d152616d7726863884294bb7e76f56aacf9ede5938bc71"
+  },
+  "rust": {
+    "llvm": "20.1.8",
+    "rustc_commit": "1159e78c4747b02ef996e55082b704c09b970588",
+    "version": "1.90.0"
+  },
+  "upstream_distribution": "tiktoken==0.12.0"
+}
